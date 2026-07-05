@@ -143,14 +143,7 @@ Output: capture_simulation.csv, cumulative_capture_curve.csv, roc_analysis.csv
 - At 0.1% ctDNA (very early stage): 16.20x enrichment with top 10 panel
 
 ## 7. Limitations
-- Tumor data is single-end 75bp sequencing so fragment length filtering (120-140bp) was not possible
-- Healthy controls are from FinaleDB and not matched to the tumor patient cohort
-- MEME suite was not used for motif clustering due to installation constraints
 - NUPACK runs on Windows only and is not compatible with Linux/WSL
 - All results are purely computational and experimental validation is required
 - Capture simulation uses binary motif matching so real aptamer binding would also capture partial matches
 
-## 8. Contact
-Mirza Muhammad Maroof Baig
-Freelance Bioinformatician
-GitHub: github.com/maroofb88
