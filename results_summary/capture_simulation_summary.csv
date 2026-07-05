@@ -1,0 +1,6 @@
+scenario,n_aptamers,sensitivity_pct,specificity_pct,enrichment_fold,tumor_captured,healthy_captured
+Top 1 aptamer (GCTGTATA),1,0.021,99.999,17.5,21,1
+Top 5 aptamers,5,0.092,99.995,15.67,92,5
+Top 10 aptamers,10,0.181,99.989,14.25,181,11
+Top 20 aptamers,20,0.354,99.974,12.09,354,26
+Top 50 aptamers (full panel),50,0.973,99.903,9.2,973,97

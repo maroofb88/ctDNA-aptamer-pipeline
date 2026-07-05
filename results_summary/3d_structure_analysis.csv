@@ -1,0 +1,6 @@
+aptamer_id,motif,probe,fold_enrichment,total_atoms,dim_x,dim_y,dim_z,loop_span,loop_width,loop_height,stem_rise_avg,stem_base_pairs,loop_nucleotides,final_energy,loop_template
+APT004,GCTGTATA,TATACAGC,21.0,1603,24.08,79.18,29.81,10.66,6.57,13.39,5.54,22,8,-1100.828,"2QUX (2.44A, 62.5% homology)"
+APT003,TAGATACC,GGTATCTA,18.0,1603,23.75,78.61,29.65,12.28,8.31,14.98,5.55,22,8,-1167.639,RNAcomposer
+APT006,CAATCTAC,GTAGATTG,16.0,1606,24.45,76.38,30.25,12.34,10.17,13.02,5.59,22,8,-1138.688,RNAcomposer
+APT010,TATTAGGG,CCCTAATA,15.0,1600,23.35,77.23,29.24,10.14,9.62,13.68,5.53,22,8,-1105.248,RNAcomposer
+APT008,GTATCATA,TATGATAC,20.0,1602,24.98,77.92,29.32,10.29,10.67,15.53,5.53,22,8,-1118.719,RNAcomposer
