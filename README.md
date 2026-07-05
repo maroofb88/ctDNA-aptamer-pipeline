@@ -29,6 +29,18 @@ This repository contains the complete in silico pipeline for designing DNA aptam
 - At 0.1% ctDNA (early detection): 16.20x enrichment with top 10 panel
 
 ## Requirements
-Python packages: pandas, scipy, statsmodels, ViennaRNA (pip install ViennaRNA)
-NUPACK 4.0.1.8: Windows only, install from nupack-win releases
-Bioinformatics tools: BWA-MEM, samtools, bedtools, bgzip
+
+### Linux/WSL
+- Python 3.12
+- pip install pandas scipy statsmodels ViennaRNA
+- sudo apt install bwa samtools bedtools tabix
+
+### Windows (NUPACK only)
+- Python 3.12 from python.org
+- NUPACK 4.0.1.8 from github.com/ww-rm/nupack-win/releases
+- py -3.12 -m pip install nupack-4.0.1.8-cp312-cp312-win_amd64.whl
+
+### Reference Data
+- hg38 reference genome (UCSC Genome Browser)
+- Healthy cfDNA: FinaleDB (finaledb.research.cchmc.org)
+- Tumor cfDNA: NCBI SRA (SRR33483167, SRR33483183, SRR33483184, SRR33483185)
